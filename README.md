@@ -1,105 +1,69 @@
-# Magnum - Enhanced Claude Code Desktop
+# Magnum
 
-A modern desktop application that provides an enhanced user interface for Claude Code with advanced features and intuitive design.
+Magnum is an agentic development environment (ADE): a native desktop app, written in Rust, for running coding agents on your own machines. It runs Claude Code, Codex, GitHub Copilot, OpenCode, Pi and Antigravity on the plans or API keys you already have, on this computer and on machines you reach over SSH.
 
-## What is Magnum?
+Website: [magnumade.com](https://magnumade.com) · Guide: [magnumade.com/guide](https://magnumade.com/guide/) · Changelog: [magnumade.com/changelog](https://magnumade.com/changelog/)
 
-Magnum transforms the Claude Code experience with a beautiful, native desktop interface that makes AI-powered development more productive and enjoyable. Built for developers who want the full power of Claude Code with a superior user experience.
+This repository holds Magnum's releases. Development happens in a private repository.
 
-## Key Features
+## What it does
 
-### 🎨 Modern Desktop Interface
-- Native desktop application for Windows, macOS, and Linux
-- Dark theme optimized for development workflows
-- Terminal-style chat interface with bottom-anchored messaging
-- Real-time message streaming with visual indicators
-- Responsive layout that adapts to your screen size
+- **Sessions**: an agent works on a task in a session; the sidebar shows every session and whether it needs you. Approvals sit above the message box (`⌘↩` allow, `⌘⌫` deny).
+- **Machines**: projects on this computer, SSH hosts, Docker Sandboxes, OrbStack and cloud machines, each with live CPU, memory and disk, installed agents, terminal and files.
+- **Swarm**: a lead session splits a task among workers in their own worktrees and machines; Lead, Workers and Advisor models can come from different agents.
+- **Factory**: a line defined in your repository (`.magnum/automations/*.toml`) takes an issue from GitHub, Linear or Slack to a pull request: spec, build, your CI, review by a second model, PR, rework.
+- **Workspaces and Teams**: goals, context, repositories, machines, tools and guardrails in one workspace; share it and live sessions with teammates, end-to-end encrypted.
+- **Safety and control**: OS sandboxing, Open / Guarded / Strict presets, spend caps, plan-window reserves, audit log, OpenTelemetry export.
+- **iPhone companion**: pair from the first-launch screen (App Store or TestFlight).
 
-### 🧠 Advanced AI Modes
-- **Deep Think Mode**: Enhanced analysis for complex problems
-- **Plan Mode**: Strategic planning without executing changes
-- **Agent-Edit Mode**: Direct code implementation and modifications
-- Intelligent mode switching with visual feedback and keyboard shortcuts
+## Install
 
-### 🔒 Smart Permission System
-- User-in-the-loop security for all operations
-- Pre-configured rule templates for common workflows
-- Real-time permission prompts with risk assessment
-- Batch approval/denial for multiple requests
-- Rule learning system for automated future decisions
+**macOS** (Apple silicon):
 
-### 📊 Usage Analytics
-- Real-time token usage monitoring
-- Session, daily, and weekly usage breakdowns
-- Model-specific cost tracking (Opus, Sonnet, Haiku)
-- Context window utilization with safety indicators
-- Timeline-based metrics with drill-down capabilities
+```bash
+curl -fsSL https://magnumade.com/macos/install.sh | bash
+```
 
-### 🔧 Enhanced Development Tools
-- Integrated file system navigation
-- Advanced Git operations with AI-powered commit messages
-- Multi-panel workspace with resizable sections
-- Working directory management
-- Built-in terminal integration
+Puts Magnum in Applications and opens it. Or download the `.dmg` from the [latest release](https://github.com/wenod/magnum-exp/releases/latest).
 
-### 🌐 MCP Server Support
-- Context7 for smart documentation lookup
-- Desktop Commander for enhanced system operations
-- Memory persistence across sessions
-- Playwright for browser automation
-- Supabase database integration
-- Icons8 asset management
+**Linux** (x86_64 or arm64, glibc 2.35+, e.g. Ubuntu 22.04 or newer):
 
-### 📱 Cross-Platform Compatibility
-- Native desktop performance on all platforms
-- Progressive Web App (PWA) support for browser access
-- Consistent experience across Windows, macOS, and Linux
-- Mobile-optimized interface for tablets and phones
+```bash
+curl -fsSL https://magnumade.com/linux/install.sh | bash
+```
 
-### ⚡ Performance & Reliability
-- Real-time WebSocket communication
-- Session persistence across restarts
-- Automatic error recovery
-- Fast startup times with native system integration
-- Minimal resource usage compared to web-based alternatives
+Puts `magnum` in `~/.local/bin` with an applications-menu entry.
 
-## Installation
+**Windows 10/11** (x64, beta), in PowerShell:
 
-Download the appropriate installer for your platform from the Releases section:
+```powershell
+irm https://magnumade.com/windows/install.ps1 | iex
+```
 
-- **Windows**: `.msi` installer
-- **macOS**: `.dmg` disk image
-- **Linux**: `.deb`, `.rpm`, or `.AppImage` packages
+Not yet code-signed: if SmartScreen prompts, choose More info, then Run anyway. The Windows build doesn't update itself yet; run the installer again for a new version.
 
-## System Requirements
+Magnum needs at least one agent CLI. On first launch it lists the agents found, with Install and Sign In for each, then Git and GitHub.
 
-- **Windows**: Windows 10 or later
-- **macOS**: macOS 10.15 or later  
-- **Linux**: Modern distribution with glibc 2.17+
-- **Memory**: 512MB RAM minimum, 1GB recommended
-- **Storage**: 100MB available space
-- **Network**: Internet connection for Claude Code integration
+## Updates
 
-## Prerequisites
+macOS and Linux builds update themselves: a notification says when a new version is out, and Update at the foot of the sidebar shows what's new. Update archives are signed and checked before they're applied.
 
-Magnum requires Claude Code CLI to be installed and configured on your system. Visit the official Claude Code documentation for setup instructions.
+## Release assets
 
-## Getting Started
-
-1. Install Claude Code CLI and configure your API access
-2. Download and install Magnum for your platform
-3. Launch Magnum and select your working directory
-4. Start chatting with Claude through the enhanced interface
-5. Explore the permission settings and usage analytics
+| File | What it is |
+| --- | --- |
+| `Magnum_<version>_aarch64.dmg` | macOS installer |
+| `Magnum-macos-aarch64.app.tar.gz` | macOS app, used by self-update |
+| `Magnum-linux-x86_64.tar.gz`, `Magnum-linux-aarch64.tar.gz` | Linux app |
+| `Magnum-windows-x86_64.zip` | Windows app (beta) |
+| `magnum-node-<os>-<arch>.gz` | The node Magnum installs on a remote machine over SSH |
+| `*.sig` | Signatures for the update archives |
+| `latest.json` | Update feed |
 
 ## Support
 
-For issues, questions, or feature requests, please use the Issues section of this repository.
+Questions, bugs and feature requests: [Issues](https://github.com/wenod/magnum-exp/issues), [magnumade.com](https://magnumade.com) or [@magnumade](https://x.com/magnumade).
 
 ## License
 
-This software is distributed under a proprietary license. All rights reserved.
-
----
-
-*Magnum - Making AI development faster, smarter, and more intuitive.*
+Proprietary. All rights reserved.
