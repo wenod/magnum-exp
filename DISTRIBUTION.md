@@ -1,42 +1,37 @@
-# Distribution Guide
+# Distribution
 
-This repository is used for distributing Magnum desktop application binaries.
+This repository distributes Magnum. Binaries are attached to [GitHub Releases](https://github.com/wenod/magnum-exp/releases), not stored in git; development happens in a private repository.
 
-## Release Process
+## Releases
 
-1. Build applications for all platforms using the main development repository
-2. Test thoroughly on target platforms
-3. Create a new GitHub Release with version tag (e.g., `v1.0.0`)
-4. Upload platform-specific binaries to the release:
-   - `Magnum-v1.0.0-macos.dmg` - macOS installer
-   - `Magnum-v1.0.0-windows.msi` - Windows installer  
-   - `Magnum-v1.0.0-linux.deb` - Debian/Ubuntu package
-   - `Magnum-v1.0.0-linux.rpm` - RedHat/Fedora package
-   - `Magnum-v1.0.0-linux.AppImage` - Universal Linux binary
+Each version is a release tagged `vX.Y.Z`, named `Magnum X.Y.Z · Beta`, with its notes. The newest is marked latest, and [magnumade.com](https://magnumade.com) and its install scripts download from it.
 
-## Binary Naming Convention
+- A patch version (2.10.1) is fixes and small things; a minor version (2.11.0) a change worth a headline.
+- The macOS build is published first. The Linux and Windows builds are added to the same release when they finish.
 
-Format: `Magnum-v{VERSION}-{PLATFORM}.{EXTENSION}`
+## Assets
 
-Examples:
-- `Magnum-v1.0.0-macos.dmg`
-- `Magnum-v1.0.0-windows.msi`
-- `Magnum-v1.0.0-linux.deb`
-- `Magnum-v1.0.0-linux.rpm`
-- `Magnum-v1.0.0-linux.AppImage`
+| File | Platform | What it is |
+| --- | --- | --- |
+| `Magnum_<version>_aarch64.dmg` | macOS, Apple silicon | Installer, signed and notarized |
+| `Magnum-macos-aarch64.app.tar.gz` | macOS, Apple silicon | The app, for self-update |
+| `Magnum-linux-x86_64.tar.gz` | Linux x86_64 | The app, with its `install.sh` |
+| `Magnum-linux-aarch64.tar.gz` | Linux arm64 | The app, with its `install.sh` |
+| `Magnum-windows-x86_64.zip` | Windows 10/11 x64 | The app (beta, not yet code-signed) |
+| `magnum-node-linux-x86_64.gz`, `magnum-node-linux-aarch64.gz` | Linux | The node Magnum installs on a remote machine over SSH |
+| `magnum-node-macos-aarch64.gz`, `magnum-node-macos-x86_64.gz` | macOS | The node, for remote Macs |
+| `*.sig` | | Signature of the file it's named after |
+| `latest.json` | | Update feed |
 
-## Version History
+## Updates
 
-Versions will be documented in GitHub Releases with detailed changelog.
+`latest.json` names the newest version, its notes, and the archive and signature for `darwin-aarch64`, `linux-x86_64` and `linux-aarch64`. Magnum reads it, downloads the archive for its platform, and installs it only if the signature checks against the key built into the app. Linux appears in it once the Linux builds have landed on the release.
 
-## Platform Support
+Windows isn't in the feed yet: the Windows build doesn't update itself. Run the installer again for a new version.
 
-- **macOS**: 10.15+ (Intel and Apple Silicon)
-- **Windows**: Windows 10/11 (64-bit)
-- **Linux**: Modern distributions (glibc 2.17+)
+## Platform support
 
-## Notes
-
-- Binaries are stored as GitHub Release attachments, not in git
-- This repository contains only documentation and metadata
-- Main development happens in the private development repository
+- **macOS**: Apple silicon
+- **Linux**: x86_64 and arm64, glibc 2.35+ (e.g. Ubuntu 22.04 or newer)
+- **Windows**: 10 and 11, x64 (beta)
+- **Remote machines**: Linux (x86_64, arm64) and macOS, reached over SSH
