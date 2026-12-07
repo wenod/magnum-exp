@@ -1,665 +1,315 @@
 # Changelog
 
-All notable changes to Magnum will be documented in this file.
+Full notes for each version: [magnumade.com/changelog](https://magnumade.com/changelog/) and [GitHub Releases](https://github.com/wenod/magnum-exp/releases).
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+Magnum was rewritten in Rust from 0.89. Version 2.2 carries on from the first Magnum's 2.1: since then a patch version (2.2.1) is fixes and small things, a minor version (2.3) a change worth a headline.
 
----
+## [2.10.0](https://github.com/wenod/magnum-exp/releases/tag/v2.10.0) - 2026-12-06
 
-## [Unreleased]
+- Unified Model & Swarm Panel
+- Workspace & Account Configuration
+- Machines, Networking & Sidebar
 
-### Coming Soon
-- Enhanced permission system with rule templates
-- Multi-model support with streaming optimization
-- Improved context window management
+## [2.9.0](https://github.com/wenod/magnum-exp/releases/tag/v2.9.0) - 2026-12-06
 
----
+- Shared app previews
+- Anthropic API key
+- Mosaic
+- Fixes
 
-## [0.88.152] - 2026-10-03
+## [2.8.0](https://github.com/wenod/magnum-exp/releases/tag/v2.8.0) - 2026-12-03
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- Mosaic
+- What a turn did
+- Artefacts
 
----
+## [2.7.0](https://github.com/wenod/magnum-exp/releases/tag/v2.7.0) - 2026-12-02
 
-## [0.88.151] - 2026-03-08
+- Shared sessions
+- Welcome
+- Look and type
+- Machines and jobs
+- Fixes
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [2.6.0](https://github.com/wenod/magnum-exp/releases/tag/v2.6.0) - 2026-12-01
 
----
+- Review Loop
+- Jobs
+- Factory
+- Cloud machines
+- Settings
+- Menu bar
+- Look and type
+- Smaller download
+- Fixes
 
-## [0.88.150] - 2026-02-28
+## [2.5.0](https://github.com/wenod/magnum-exp/releases/tag/v2.5.0) - 2026-11-28
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- Sidebar
+- Board
+- Windows (beta)
+- Fixes
 
----
+## [2.4.0](https://github.com/wenod/magnum-exp/releases/tag/v2.4.0) - 2026-11-27
 
-## [0.88.149] - 2026-02-28
+- Workspaces and projects
+- iPhone
+- Fixes
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [2.3.2](https://github.com/wenod/magnum-exp/releases/tag/v2.3.2) - 2026-11-26
 
----
+- Message box
+- New session
+- Tabs
 
-## [0.88.148] - 2026-02-28
+## [2.3.1](https://github.com/wenod/magnum-exp/releases/tag/v2.3.1) - 2026-11-26
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- How Magnum Works
+- Feedback
+- Look
 
----
+## [2.3.0](https://github.com/wenod/magnum-exp/releases/tag/v2.3.0) - 2026-11-26
 
-## [0.88.147] - 2026-02-25
+- Welcome
+- Factory
+- Sessions
+- Telemetry for your workspaces
+- Settings
+- Machines
+- Look
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [2.2.1](https://github.com/wenod/magnum-exp/releases/tag/v2.2.1) - 2026-11-25
 
----
+- Faster
+- Factory
+- Under the hood
 
-## [0.88.146] - 2026-02-22
+## [2.2.0](https://github.com/wenod/magnum-exp/releases/tag/v2.2.0) - 2026-11-25
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- Fixes
+- Versions
+- The Guide
+- iPhone
 
----
+## [0.119.0](https://github.com/wenod/magnum-exp/releases/tag/v0.119.0) - 2026-11-25
 
-## [0.88.145] - 2026-02-21
+- Factory: from an issue to a pull request
+- Linear and Slack
+- Automations
+- Teams, by invite
+- Workspaces
+- Settings, by where they belong
+- Board
+- Also new
+- Fixes
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.118.1](https://github.com/wenod/magnum-exp/releases/tag/v0.118.1) - 2026-11-19
 
----
+- Fixes
+- Workspaces
+- Start where you left off
+- Your machines
+- Tabs and tiles
 
-## [0.88.144] - 2026-02-21
+## [0.118.0](https://github.com/wenod/magnum-exp/releases/tag/v0.118.0) - 2026-11-18
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- A new sidebar
+- Workspaces
+- Goal and Context
+- Projects and repositories
+- Machines for a workspace
+- Policy
+- Spend and the cap
+- Audit
+- Remote machines
+- Fixes
 
----
+## [0.117.0](https://github.com/wenod/magnum-exp/releases/tag/v0.117.0) - 2026-11-17
 
-## [0.88.143] - 2026-02-21
+- Magnum on your iPhone
+- Swarm, the Factory and machines
+- Leads and workers
+- Picking a model
+- Look and feel
+- Setup without leaving Magnum
+- Storage
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.116.0](https://github.com/wenod/magnum-exp/releases/tag/v0.116.0) - 2026-11-15
 
----
+- Networks
+- Look
 
-## [0.88.142] - 2026-02-21
+## [0.115.0](https://github.com/wenod/magnum-exp/releases/tag/v0.115.0) - 2026-11-15
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- Board
+- Balanced
+- Links
+- Fixed
 
----
+## [0.114.0](https://github.com/wenod/magnum-exp/releases/tag/v0.114.0) - 2026-11-13
 
-## [0.88.141] - 2026-02-19
+- Agents
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.113.0](https://github.com/wenod/magnum-exp/releases/tag/v0.113.0) - 2026-11-13
 
----
+- Agents
 
-## [0.88.140] - 2026-02-18
+## [0.112.0](https://github.com/wenod/magnum-exp/releases/tag/v0.112.0) - 2026-11-13
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- Look
 
----
+## [0.111.0](https://github.com/wenod/magnum-exp/releases/tag/v0.111.0) - 2026-11-13
 
-## [0.88.139] - 2026-02-18
+- Agents
+- Board
+- Window
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.110.0](https://github.com/wenod/magnum-exp/releases/tag/v0.110.0) - 2026-11-13
 
----
+- Automations
 
-## [0.88.138] - 2026-02-18
+## [0.109.0](https://github.com/wenod/magnum-exp/releases/tag/v0.109.0) - 2026-11-12
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- Accounts
+- Settings
+- Sidebar
 
----
+## [0.108.0](https://github.com/wenod/magnum-exp/releases/tag/v0.108.0) - 2026-11-12
 
-## [0.88.137] - 2026-02-17
+- Tabs for everything
+- Pages and devices
+- Run
+- A quieter Ink
+- Sessions
+- Machines
+- Website
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.107.0](https://github.com/wenod/magnum-exp/releases/tag/v0.107.0) - 2026-11-10
 
----
+- The Board
+- Many agents
+- The window
+- The message box
+- The Guide
 
-## [0.88.136] - 2026-02-17
+## [0.106.0](https://github.com/wenod/magnum-exp/releases/tag/v0.106.0) - 2026-11-09
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- OpenCode
+- Balanced
+- Sessions
+- Magnum Router
 
----
+## [0.105.0](https://github.com/wenod/magnum-exp/releases/tag/v0.105.0) - 2026-11-08
 
-## [0.88.135] - 2026-02-17
+- Quitting
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.104.0](https://github.com/wenod/magnum-exp/releases/tag/v0.104.0) - 2026-11-08
 
----
+- Updates
+- Look
 
-## [0.88.134] - 2026-02-16
+## [0.103.0](https://github.com/wenod/magnum-exp/releases/tag/v0.103.0) - 2026-11-08
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- Magnum Router
+- Balanced
+- Machines
+- Run and Ship
+- Terminal and look
 
----
+## [0.102.0](https://github.com/wenod/magnum-exp/releases/tag/v0.102.0) - 2026-11-07
 
-## [0.88.133] - 2026-02-16
+- Updates come to you
+- Hooks
+- Skills and Connectors
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.101.0](https://github.com/wenod/magnum-exp/releases/tag/v0.101.0) - 2026-11-07
 
----
+- Sections in the sidebar
+- MCP servers, reworked
+- Docker Sandboxes as machines
+- Fixes
+- The website
 
-## [0.88.132] - 2026-02-16
+## [0.100.0](https://github.com/wenod/magnum-exp/releases/tag/v0.100.0) - 2026-11-07
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- A calmer sidebar
+- Machines in the sidebar
+- Polish
 
----
+## [0.99.0](https://github.com/wenod/magnum-exp/releases/tag/v0.99.0) - 2026-11-06
 
-## [0.88.131] - 2026-02-16
+- Your servers
+- MCP servers
+- The ibex
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.98.0](https://github.com/wenod/magnum-exp/releases/tag/v0.98.0) - 2026-11-06
 
----
+- The Magnum Guide
+- Balanced
+- Board
+- From a real test run
+- Smaller things
 
-## [0.88.130] - 2026-02-16
+## [0.97.0](https://github.com/wenod/magnum-exp/releases/tag/v0.97.0) - 2026-11-06
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- Popups and the canvas
+- Worktrees and copies
+- Remote projects
+- Currents and nodes
+- Linux
+- Look
 
----
+## [0.96.0](https://github.com/wenod/magnum-exp/releases/tag/v0.96.0) - 2026-11-05
 
-## [0.88.129] - 2026-02-16
+- Machines
+- Pickers
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.95.0](https://github.com/wenod/magnum-exp/releases/tag/v0.95.0) - 2026-11-05
 
----
+- Run and Ship
+- Workers and Magnum Router
+- Also
 
-## [0.88.128] - 2026-02-16
+## [0.94.0](https://github.com/wenod/magnum-exp/releases/tag/v0.94.0) - 2026-11-03
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- Agents keep running
+- Worktrees
+- Continue on…
+- Also
 
----
+## [0.93.0](https://github.com/wenod/magnum-exp/releases/tag/v0.93.0) - 2026-11-03
 
-## [0.88.127] - 2026-02-15
+- Any agent, any machine
+- One project, several machines
+- Usage
+- Also
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.92.0](https://github.com/wenod/magnum-exp/releases/tag/v0.92.0) - 2026-11-03
 
----
+- Sidebar, rebuilt
+- Sessions
+- Terminals
+- Also
 
-## [0.88.126] - 2026-02-15
+## [0.91.0](https://github.com/wenod/magnum-exp/releases/tag/v0.91.0) - 2026-11-01
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- Settings, reorganized
+- Sessions
+- Remote instances
 
----
+## [0.90.0](https://github.com/wenod/magnum-exp/releases/tag/v0.90.0) - 2026-11-01
 
-## [0.88.125] - 2026-02-15
+- Remote instances over SSH
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+## [0.89.1](https://github.com/wenod/magnum-exp/releases/tag/v0.89.1) - 2026-10-31
 
----
+- Magnum for Linux (x86_64, arm64)
+- About 30% smaller download
 
-## [0.88.124] - 2026-02-15
+## [0.89.0](https://github.com/wenod/magnum-exp/releases/tag/v0.89.0) - 2026-10-31
 
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
+- First native Magnum: Rust on GPUI, no web view
 
----
+## Earlier
 
-## [0.88.123] - 2026-02-14
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.122] - 2025-12-29
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.121] - 2025-12-29
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.120] - 2025-12-29
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.119] - 2025-12-29
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.117] - 2025-12-29
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.116] - 2025-12-26
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.115] - 2025-12-26
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.114] - 2025-12-08
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.113] - 2025-12-07
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.112] - 2025-12-06
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.111] - 2025-12-06
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.110] - 2025-11-26
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.109] - 2025-11-26
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.108] - 2025-11-26
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.107] - 2025-11-26
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.106] - 2025-11-26
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.105] - 2025-11-26
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.104] - 2025-11-26
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.103] - 2025-11-26
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.102] - 2025-11-25
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.101] - 2025-11-25
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.100] - 2025-11-20
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.99] - 2025-11-19
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.98] - 2025-11-19
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.97] - 2025-11-19
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.96] - 2025-11-19
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.95] - 2025-11-19
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.94] - 2025-11-19
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.93] - 2025-11-19
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.92] - 2025-11-19
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.91] - 2025-11-19
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.90] - 2025-11-18
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.89] - 2025-11-18
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.88] - 2025-11-18
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.87] - 2025-11-18
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.86] - 2025-11-17
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.85] - 2025-11-10
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.84] - 2025-11-10
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.83] - 2025-11-10
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.82] - 2025-11-10
-
-This release includes:
-- Professional auto-scroll & focus behavior
-- Context-aware streaming with embedded final responses
-- Persistent live status in task groups during streaming
-
----
-
-## [0.88.81] - 2025-11-10
-
-### Enhanced UI Polish & Settings Organization
-
-Polished settings modal with better layout, improved diagnostics display, and reorganized footer components for cleaner architecture. Settings now features tabbed navigation with dedicated sections for MCP servers, permissions, and general preferences.
-
-**Key Improvements:**
-- Settings modal redesign with tabbed interface
-- Improved diagnostics layout with better error visibility
-- Footer component reorganization for maintainability
-- Enhanced MCP server configuration UI
-
----
-
-## Previous Releases
-
-For detailed changelog of earlier releases, visit the [releases page](https://github.com/wenod/magnum-exp/releases).
+The first Magnum (v1.0.x, 0.88.x, 2025-08 to 2026-10): see [GitHub Releases](https://github.com/wenod/magnum-exp/releases).
