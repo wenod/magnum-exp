@@ -2,7 +2,7 @@
 
 Magnum is an agentic development environment (ADE): a native desktop app, written in Rust, for running coding agents on your own machines. It runs Claude Code, Codex, GitHub Copilot, OpenCode, Pi and Antigravity on the plans or API keys you already have, on this computer and on machines you reach over SSH.
 
-Website: [magnumade.com](https://magnumade.com) · Guide: [magnumade.com/guide](https://magnumade.com/guide/) · Changelog: [magnumade.com/changelog](https://magnumade.com/changelog/)
+Website: [magnumade.com](https://magnumade.com) · Guide: [magnumade.com/guide](https://magnumade.com/guide/) · Changelog: [magnumade.com/changelog](https://magnumade.com/changelog/) · Discord: [discord.gg/T8DbeK5w3](https://discord.gg/T8DbeK5w3)
 
 This repository holds Magnum's releases. Development happens in a private repository.
 
