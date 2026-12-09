@@ -4,6 +4,12 @@ Full notes for each version: [magnumade.com/changelog](https://magnumade.com/cha
 
 Magnum was rewritten in Rust from 0.89. Version 2.2 carries on from the first Magnum's 2.1: since then a patch version (2.2.1) is fixes and small things, a minor version (2.3) a change worth a headline.
 
+## [2.14.0](https://github.com/wenod/magnum-exp/releases/tag/v2.14.0) - 2026-12-09
+
+- Ask
+- Factory and automations
+- Look and speed
+
 ## [2.13.0](https://github.com/wenod/magnum-exp/releases/tag/v2.13.0) - 2026-12-08
 
 - The run card
