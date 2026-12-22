@@ -4,7 +4,7 @@ This repository distributes Magnum. Binaries are attached to [GitHub Releases](h
 
 ## Releases
 
-Each version is a release tagged `vX.Y.Z`, named `Magnum X.Y.Z · Beta`, with its notes. The newest is marked latest, and [magnumade.com](https://magnumade.com) and its install scripts download from it.
+Each version is a release tagged `vX.Y.Z`, named `Magnum X.Y.Z · Beta`, with its notes. The newest is marked latest, and [magnumx.dev](https://magnumx.dev) and its install scripts download from it.
 
 - A patch version (2.10.1) is fixes and small things; a minor version (2.11.0) a change worth a headline.
 - The macOS build is published first. The Linux and Windows builds are added to the same release when they finish.

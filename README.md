@@ -2,7 +2,7 @@
 
 Magnum is an agentic development environment (ADE): a native desktop app, written in Rust, for running coding agents on your own machines. It runs Claude Code, Codex, GitHub Copilot, OpenCode, Pi and Antigravity on the plans or API keys you already have, on this computer and on machines you reach over SSH.
 
-Website: [magnumade.com](https://magnumade.com) · Guide: [magnumade.com/guide](https://magnumade.com/guide/) · Changelog: [magnumade.com/changelog](https://magnumade.com/changelog/) · Discord: [discord.gg/T8DbeK5w3](https://discord.gg/T8DbeK5w3)
+Website: [magnumx.dev](https://magnumx.dev) · Guide: [magnumx.dev/guide](https://magnumx.dev/guide/) · Changelog: [magnumx.dev/changelog](https://magnumx.dev/changelog/) · Discord: [discord.gg/T8DbeK5w3](https://discord.gg/T8DbeK5w3)
 
 This repository holds Magnum's releases. Development happens in a private repository.
 
@@ -21,7 +21,7 @@ This repository holds Magnum's releases. Development happens in a private reposi
 **macOS** (Apple silicon):
 
 ```bash
-curl -fsSL https://magnumade.com/macos/install.sh | bash
+curl -fsSL https://magnumx.dev/macos/install.sh | bash
 ```
 
 Puts Magnum in Applications and opens it. Or download the `.dmg` from the [latest release](https://github.com/wenod/magnum-exp/releases/latest).
@@ -29,7 +29,7 @@ Puts Magnum in Applications and opens it. Or download the `.dmg` from the [lates
 **Linux** (x86_64 or arm64, glibc 2.35+, e.g. Ubuntu 22.04 or newer):
 
 ```bash
-curl -fsSL https://magnumade.com/linux/install.sh | bash
+curl -fsSL https://magnumx.dev/linux/install.sh | bash
 ```
 
 Puts `magnum` in `~/.local/bin` with an applications-menu entry.
@@ -37,7 +37,7 @@ Puts `magnum` in `~/.local/bin` with an applications-menu entry.
 **Windows 10/11** (x64, beta), in PowerShell:
 
 ```powershell
-irm https://magnumade.com/windows/install.ps1 | iex
+irm https://magnumx.dev/windows/install.ps1 | iex
 ```
 
 Not yet code-signed: if SmartScreen prompts, choose More info, then Run anyway. The Windows build doesn't update itself yet; run the installer again for a new version.
@@ -62,7 +62,7 @@ macOS and Linux builds update themselves: a notification says when a new version
 
 ## Support
 
-Questions, bugs and feature requests: [Issues](https://github.com/wenod/magnum-exp/issues), [magnumade.com](https://magnumade.com) or [@magnumade](https://x.com/magnumade).
+Questions, bugs and feature requests: [Issues](https://github.com/wenod/magnum-exp/issues), [magnumx.dev](https://magnumx.dev) or [@magnumade](https://x.com/magnumade).
 
 ## License
 

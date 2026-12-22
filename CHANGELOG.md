@@ -1,6 +1,6 @@
 # Changelog
 
-Full notes for each version: [magnumade.com/changelog](https://magnumade.com/changelog/) and [GitHub Releases](https://github.com/wenod/magnum-exp/releases).
+Full notes for each version: [magnumx.dev/changelog](https://magnumx.dev/changelog/) and [GitHub Releases](https://github.com/wenod/magnum-exp/releases).
 
 Magnum was rewritten in Rust from 0.89. Version 2.2 carries on from the first Magnum's 2.1: since then a patch version (2.2.1) is fixes and small things, a minor version (2.3) a change worth a headline.
 
