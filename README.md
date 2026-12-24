@@ -62,7 +62,7 @@ macOS and Linux builds update themselves: a notification says when a new version
 
 ## Support
 
-Questions, bugs and feature requests: [Issues](https://github.com/wenod/magnum-exp/issues), [magnumx.dev](https://magnumx.dev) or [@magnumade](https://x.com/magnumade).
+Questions, bugs and feature requests: [Issues](https://github.com/wenod/magnum-exp/issues), [magnumx.dev](https://magnumx.dev) or [@magnum_dev](https://x.com/magnum_dev).
 
 ## License
 
