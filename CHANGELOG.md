@@ -4,6 +4,20 @@ Full notes for each version: [magnumx.dev/changelog](https://magnumx.dev/changel
 
 Magnum was rewritten in Rust from 0.89. Version 2.2 carries on from the first Magnum's 2.1: since then a patch version (2.2.1) is fixes and small things, a minor version (2.3) a change worth a headline.
 
+## [2.24.0](https://github.com/wenod/magnum-exp/releases/tag/v2.24.0) - 2026-12-26
+
+- Live pages (Artefacts)
+- Teams
+- Swarm
+- Agents
+- Always-on machine
+- Your repositories, your say
+- Workspaces and sidebar
+- Files, browser and devices
+- Faster and lighter
+- Look
+- Also changed
+
 ## [2.23.0](https://github.com/wenod/magnum-exp/releases/tag/v2.23.0) - 2026-12-21
 
 - Workspaces
